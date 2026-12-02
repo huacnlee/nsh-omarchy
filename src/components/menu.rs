@@ -10,7 +10,7 @@
 //!   [`DURATION_BASE`](tokens::DURATION_BASE) (none under reduced motion);
 //! - rows: hover/focus wash with accent text (the cursor), pressed fill,
 //!   disabled text without washes;
-//! - shortcuts: right-aligned monospaced keycap text;
+//! - shortcuts: right-aligned muted monospaced text (no key cap);
 //! - checkable rows: an accent check at the right edge while checked;
 //! - separators (1px divider) and group headings.
 //!
